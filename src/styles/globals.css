@@ -1,0 +1,8 @@
+:root {
+  --mantine-font-family: var(--font-playfair), serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-playfair), serif;
+}
